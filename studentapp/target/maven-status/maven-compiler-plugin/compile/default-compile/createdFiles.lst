@@ -1,0 +1,6 @@
+com\student\studentapp\StudentServiceImpl.class
+com\student\studentapp\StudentRepository.class
+com\student\studentapp\StudentController.class
+com\student\studentapp\StudentService.class
+com\student\studentapp\Student.class
+com\student\studentapp\StudentappApplication.class
